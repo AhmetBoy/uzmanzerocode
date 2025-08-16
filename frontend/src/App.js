@@ -162,9 +162,9 @@ function App() {
         });
 
         if (response.ok) {
-          if (type === 'personel') fetchPersonel();
-          if (type === 'firma') fetchFirmalar();
-          if (type === 'servisNoktasi') fetchServisNoktalari();
+          if (type === 'personel') await fetchPersonel();
+          if (type === 'firma') await fetchFirmalar();
+          if (type === 'servisNoktasi') await fetchServisNoktalari();
         }
       } catch (error) {
         console.error('Silme işlemi başarısız:', error);
