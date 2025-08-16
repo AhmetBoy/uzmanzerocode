@@ -116,7 +116,7 @@ function App() {
       });
 
       if (response.ok) {
-        fetchFirmalar();
+        await fetchFirmalar();
         setEditingItem(null);
         setIsDialogOpen(false);
       }
