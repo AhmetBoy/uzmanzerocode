@@ -131,6 +131,9 @@ function App() {
         await fetchFirmalar();
         setEditingItem(null);
         setIsDialogOpen(false);
+        showNotification('success', 'Firma başarıyla kaydedildi!');
+      } else {
+        showNotification('error', 'Firma kaydedilirken hata oluştu.');
       }
     } catch (error) {
       console.error('Firma kaydedilemedi:', error);
