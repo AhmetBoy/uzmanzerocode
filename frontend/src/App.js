@@ -138,7 +138,7 @@ function App() {
       });
 
       if (response.ok) {
-        fetchServisNoktalari();
+        await fetchServisNoktalari();
         setEditingItem(null);
         setIsDialogOpen(false);
       }
