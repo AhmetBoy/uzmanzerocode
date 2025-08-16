@@ -18,8 +18,17 @@ function App() {
   const [editingItem, setEditingItem] = useState(null);
   const [isDialogOpen, setIsDialogOpen] = useState(false);
   const [loading, setLoading] = useState(false);
+  
+  // Toast notification state for better user feedback
+  const [notification, setNotification] = useState({ show: false, type: '', message: '' });
 
   const API_BASE = process.env.REACT_APP_BACKEND_URL || 'http://localhost:8001';
+
+  // Show notification function
+  const showNotification = (type, message) => {
+    setNotification({ show: true, type, message });
+    setTimeout(() => setNotification({ show: false, type: '', message: '' }), 3000);
+  };
 
   // Fetch functions
   const fetchPersonel = async () => {
