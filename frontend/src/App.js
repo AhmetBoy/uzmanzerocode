@@ -535,11 +535,14 @@ function App() {
                     Yeni Firma
                   </Button>
                 </DialogTrigger>
-                <DialogContent>
+                <DialogContent aria-describedby="firma-form-description">
                   <DialogHeader>
                     <DialogTitle>
                       {editingItem ? 'Firma Düzenle' : 'Yeni Firma Ekle'}
                     </DialogTitle>
+                    <DialogDescription id="firma-form-description">
+                      {editingItem ? 'Firma bilgilerini güncelleyin.' : 'Yeni firma bilgilerini girin.'}
+                    </DialogDescription>
                   </DialogHeader>
                   <FirmaForm
                     firma={editingItem}
