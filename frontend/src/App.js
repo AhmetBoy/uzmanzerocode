@@ -606,9 +606,12 @@ function App() {
                       Servis Noktası Ekle
                     </Button>
                   </DialogTrigger>
-                  <DialogContent>
+                  <DialogContent aria-describedby="servis-noktasi-form-description">
                     <DialogHeader>
                       <DialogTitle>Yeni Servis Noktası Ekle</DialogTitle>
+                      <DialogDescription id="servis-noktasi-form-description">
+                        Yeni servis noktası bilgilerini girin.
+                      </DialogDescription>
                     </DialogHeader>
                     <ServisNoktasiForm
                       onSave={handleSaveServisNoktasi}
