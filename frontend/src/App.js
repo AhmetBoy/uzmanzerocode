@@ -88,7 +88,7 @@ function App() {
       });
 
       if (response.ok) {
-        fetchPersonel();
+        await fetchPersonel();
         setEditingItem(null);
         setIsDialogOpen(false);
       }
