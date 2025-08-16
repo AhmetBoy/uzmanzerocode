@@ -156,6 +156,9 @@ function App() {
         await fetchServisNoktalari();
         setEditingItem(null);
         setIsDialogOpen(false);
+        showNotification('success', 'Servis noktası başarıyla eklendi!');
+      } else {
+        showNotification('error', 'Servis noktası eklenirken hata oluştu.');
       }
     } catch (error) {
       console.error('Servis noktası kaydedilemedi:', error);
