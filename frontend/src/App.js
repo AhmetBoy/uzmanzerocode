@@ -100,6 +100,9 @@ function App() {
         await fetchPersonel();
         setEditingItem(null);
         setIsDialogOpen(false);
+        showNotification('success', 'Personel başarıyla kaydedildi!');
+      } else {
+        showNotification('error', 'Personel kaydedilirken hata oluştu.');
       }
     } catch (error) {
       console.error('Personel kaydedilemedi:', error);
