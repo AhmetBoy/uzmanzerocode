@@ -183,6 +183,9 @@ function App() {
           if (type === 'personel') await fetchPersonel();
           if (type === 'firma') await fetchFirmalar();
           if (type === 'servisNoktasi') await fetchServisNoktalari();
+          showNotification('success', 'Silme işlemi başarılı!');
+        } else {
+          showNotification('error', 'Silme işlemi başarısız!');
         }
       } catch (error) {
         console.error('Silme işlemi başarısız:', error);
