@@ -457,11 +457,14 @@ function App() {
                     Yeni Çalışan
                   </Button>
                 </DialogTrigger>
-                <DialogContent>
+                <DialogContent aria-describedby="personel-form-description">
                   <DialogHeader>
                     <DialogTitle>
                       {editingItem ? 'Çalışan Düzenle' : 'Yeni Çalışan Ekle'}
                     </DialogTitle>
+                    <DialogDescription id="personel-form-description">
+                      {editingItem ? 'Çalışan bilgilerini güncelleyin.' : 'Yeni çalışan bilgilerini girin.'}
+                    </DialogDescription>
                   </DialogHeader>
                   <PersonelForm
                     personel={editingItem}
